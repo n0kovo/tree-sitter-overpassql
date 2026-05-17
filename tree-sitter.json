@@ -1,0 +1,41 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "overpassql",
+      "camelcase": "OverpassQL",
+      "title": "Overpass QL",
+      "scope": "source.overpassql",
+      "file-types": [
+        "overpassql"
+      ],
+      "injection-regex": "^overpassql$",
+      "class-name": "TreeSitterOverpassql"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "GPLv3",
+    "description": "Overpassql grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "n0kovo",
+        "url": ""
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/n0kovo/tree-sitter-overpassql",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

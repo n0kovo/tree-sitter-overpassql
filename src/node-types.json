@@ -1,0 +1,2389 @@
+[
+  {
+    "type": "area_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "around_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "coordinate",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "bbox_config",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "coordinate",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "bbox_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "coordinate",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "changed_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "compare_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "complete_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "convert_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "tag_assignment",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "coordinate",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "csv_config",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "csv_field",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "csv_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "difference_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_type",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "evaluator",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "plural_element_type",
+          "named": true
+        },
+        {
+          "type": "set_name",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "for_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "foreach_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "id_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "string_or_ident",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "if_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "if_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "evaluator",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "in_set",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "set_name",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "in_set_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "set_name",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "is_in_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "coordinate",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "item_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "local_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "macro_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "macro_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "make_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "make_tag_assignment",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "make_tag_assignment",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "set_name",
+          "named": true
+        },
+        {
+          "type": "tag_assignment",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "map_to_area_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "newer_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "out_param",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "bbox_filter",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "out_set",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "set_name",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "out_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "out_param",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "pivot_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "in_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "plural_element_type",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "poly_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "query_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "area_filter",
+          "named": true
+        },
+        {
+          "type": "around_filter",
+          "named": true
+        },
+        {
+          "type": "bbox_filter",
+          "named": true
+        },
+        {
+          "type": "changed_filter",
+          "named": true
+        },
+        {
+          "type": "element_type",
+          "named": true
+        },
+        {
+          "type": "id_filter",
+          "named": true
+        },
+        {
+          "type": "if_filter",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "in_set_filter",
+          "named": true
+        },
+        {
+          "type": "macro_filter",
+          "named": true
+        },
+        {
+          "type": "newer_filter",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "pivot_filter",
+          "named": true
+        },
+        {
+          "type": "poly_filter",
+          "named": true
+        },
+        {
+          "type": "recurse_filter",
+          "named": true
+        },
+        {
+          "type": "tag_filter",
+          "named": true
+        },
+        {
+          "type": "user_filter",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "recurse_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "recurse_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "retro_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "set_name",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "setting",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "bbox_config",
+          "named": true
+        },
+        {
+          "type": "csv_config",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "settings",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "setting",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "settings",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "standalone_compare",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "in_set",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "standalone_macro",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "string",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "string_or_ident",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "turbo_macro",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tag_assignment",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "string_or_ident",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tag_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "string_or_ident",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "timeline_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "element_type",
+          "named": true
+        },
+        {
+          "type": "evaluator",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "union_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "compare_block",
+          "named": true
+        },
+        {
+          "type": "complete_block",
+          "named": true
+        },
+        {
+          "type": "convert_statement",
+          "named": true
+        },
+        {
+          "type": "difference_block",
+          "named": true
+        },
+        {
+          "type": "for_block",
+          "named": true
+        },
+        {
+          "type": "foreach_block",
+          "named": true
+        },
+        {
+          "type": "if_block",
+          "named": true
+        },
+        {
+          "type": "is_in_statement",
+          "named": true
+        },
+        {
+          "type": "item_statement",
+          "named": true
+        },
+        {
+          "type": "local_statement",
+          "named": true
+        },
+        {
+          "type": "macro_statement",
+          "named": true
+        },
+        {
+          "type": "make_statement",
+          "named": true
+        },
+        {
+          "type": "map_to_area_statement",
+          "named": true
+        },
+        {
+          "type": "out_set",
+          "named": true
+        },
+        {
+          "type": "out_statement",
+          "named": true
+        },
+        {
+          "type": "query_statement",
+          "named": true
+        },
+        {
+          "type": "recurse_statement",
+          "named": true
+        },
+        {
+          "type": "retro_block",
+          "named": true
+        },
+        {
+          "type": "standalone_compare",
+          "named": true
+        },
+        {
+          "type": "standalone_macro",
+          "named": true
+        },
+        {
+          "type": "timeline_statement",
+          "named": true
+        },
+        {
+          "type": "union_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "user_filter",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "string_or_ident",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "!",
+    "named": false
+  },
+  {
+    "type": "!=",
+    "named": false
+  },
+  {
+    "type": "!~",
+    "named": false
+  },
+  {
+    "type": "\"",
+    "named": false
+  },
+  {
+    "type": "&&",
+    "named": false
+  },
+  {
+    "type": "'",
+    "named": false
+  },
+  {
+    "type": "(",
+    "named": false
+  },
+  {
+    "type": ")",
+    "named": false
+  },
+  {
+    "type": "*",
+    "named": false
+  },
+  {
+    "type": "+",
+    "named": false
+  },
+  {
+    "type": ",",
+    "named": false
+  },
+  {
+    "type": "-",
+    "named": false
+  },
+  {
+    "type": "->",
+    "named": false
+  },
+  {
+    "type": ".",
+    "named": false
+  },
+  {
+    "type": "/",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": "::",
+    "named": false
+  },
+  {
+    "type": ";",
+    "named": false
+  },
+  {
+    "type": "<",
+    "named": false
+  },
+  {
+    "type": "<<",
+    "named": false
+  },
+  {
+    "type": "<=",
+    "named": false
+  },
+  {
+    "type": "=",
+    "named": false
+  },
+  {
+    "type": "==",
+    "named": false
+  },
+  {
+    "type": ">",
+    "named": false
+  },
+  {
+    "type": ">=",
+    "named": false
+  },
+  {
+    "type": ">>",
+    "named": false
+  },
+  {
+    "type": "?",
+    "named": false
+  },
+  {
+    "type": "[",
+    "named": false
+  },
+  {
+    "type": "]",
+    "named": false
+  },
+  {
+    "type": "_",
+    "named": false
+  },
+  {
+    "type": "abs",
+    "named": false
+  },
+  {
+    "type": "angle",
+    "named": false
+  },
+  {
+    "type": "area",
+    "named": false
+  },
+  {
+    "type": "around",
+    "named": false
+  },
+  {
+    "type": "asc",
+    "named": false
+  },
+  {
+    "type": "bb",
+    "named": false
+  },
+  {
+    "type": "bn",
+    "named": false
+  },
+  {
+    "type": "body",
+    "named": false
+  },
+  {
+    "type": "br",
+    "named": false
+  },
+  {
+    "type": "bw",
+    "named": false
+  },
+  {
+    "type": "center",
+    "named": false
+  },
+  {
+    "type": "changed",
+    "named": false
+  },
+  {
+    "type": "changeset",
+    "named": false
+  },
+  {
+    "type": "comment",
+    "named": true,
+    "extra": true
+  },
+  {
+    "type": "compare",
+    "named": false
+  },
+  {
+    "type": "complete",
+    "named": false
+  },
+  {
+    "type": "convert",
+    "named": false
+  },
+  {
+    "type": "count",
+    "named": false
+  },
+  {
+    "type": "count_by_role",
+    "named": false
+  },
+  {
+    "type": "count_distinct_by_role",
+    "named": false
+  },
+  {
+    "type": "count_distinct_members",
+    "named": false
+  },
+  {
+    "type": "count_members",
+    "named": false
+  },
+  {
+    "type": "count_tags",
+    "named": false
+  },
+  {
+    "type": "csv",
+    "named": false
+  },
+  {
+    "type": "date",
+    "named": false
+  },
+  {
+    "type": "delta",
+    "named": false
+  },
+  {
+    "type": "derived",
+    "named": false
+  },
+  {
+    "type": "deriveds",
+    "named": false
+  },
+  {
+    "type": "else",
+    "named": false
+  },
+  {
+    "type": "false",
+    "named": false
+  },
+  {
+    "type": "for",
+    "named": false
+  },
+  {
+    "type": "foreach",
+    "named": false
+  },
+  {
+    "type": "gcat",
+    "named": false
+  },
+  {
+    "type": "geom",
+    "named": false
+  },
+  {
+    "type": "hull",
+    "named": false
+  },
+  {
+    "type": "i",
+    "named": false
+  },
+  {
+    "type": "id",
+    "named": false
+  },
+  {
+    "type": "identifier",
+    "named": true
+  },
+  {
+    "type": "ids",
+    "named": false
+  },
+  {
+    "type": "if",
+    "named": false
+  },
+  {
+    "type": "is_closed",
+    "named": false
+  },
+  {
+    "type": "is_date",
+    "named": false
+  },
+  {
+    "type": "is_in",
+    "named": false
+  },
+  {
+    "type": "is_number",
+    "named": false
+  },
+  {
+    "type": "is_tag",
+    "named": false
+  },
+  {
+    "type": "keys",
+    "named": false
+  },
+  {
+    "type": "lat",
+    "named": false
+  },
+  {
+    "type": "length",
+    "named": false
+  },
+  {
+    "type": "ll",
+    "named": false
+  },
+  {
+    "type": "llb",
+    "named": false
+  },
+  {
+    "type": "local",
+    "named": false
+  },
+  {
+    "type": "lon",
+    "named": false
+  },
+  {
+    "type": "lrs_in",
+    "named": false
+  },
+  {
+    "type": "lrs_isect",
+    "named": false
+  },
+  {
+    "type": "lrs_max",
+    "named": false
+  },
+  {
+    "type": "lrs_min",
+    "named": false
+  },
+  {
+    "type": "lrs_union",
+    "named": false
+  },
+  {
+    "type": "lstr",
+    "named": false
+  },
+  {
+    "type": "make",
+    "named": false
+  },
+  {
+    "type": "map_to_area",
+    "named": false
+  },
+  {
+    "type": "max",
+    "named": false
+  },
+  {
+    "type": "meta",
+    "named": false
+  },
+  {
+    "type": "min",
+    "named": false
+  },
+  {
+    "type": "mtype",
+    "named": false
+  },
+  {
+    "type": "n",
+    "named": false
+  },
+  {
+    "type": "newer",
+    "named": false
+  },
+  {
+    "type": "node",
+    "named": false
+  },
+  {
+    "type": "nodes",
+    "named": false
+  },
+  {
+    "type": "noids",
+    "named": false
+  },
+  {
+    "type": "nr",
+    "named": false
+  },
+  {
+    "type": "number",
+    "named": false
+  },
+  {
+    "type": "number",
+    "named": true
+  },
+  {
+    "type": "nw",
+    "named": false
+  },
+  {
+    "type": "nwr",
+    "named": false
+  },
+  {
+    "type": "out",
+    "named": false
+  },
+  {
+    "type": "per_member",
+    "named": false
+  },
+  {
+    "type": "per_vertex",
+    "named": false
+  },
+  {
+    "type": "pivot",
+    "named": false
+  },
+  {
+    "type": "poly",
+    "named": false
+  },
+  {
+    "type": "pos",
+    "named": false
+  },
+  {
+    "type": "pt",
+    "named": false
+  },
+  {
+    "type": "qt",
+    "named": false
+  },
+  {
+    "type": "r",
+    "named": false
+  },
+  {
+    "type": "ref",
+    "named": false
+  },
+  {
+    "type": "rel",
+    "named": false
+  },
+  {
+    "type": "relation",
+    "named": false
+  },
+  {
+    "type": "relations",
+    "named": false
+  },
+  {
+    "type": "retro",
+    "named": false
+  },
+  {
+    "type": "role",
+    "named": false
+  },
+  {
+    "type": "set",
+    "named": false
+  },
+  {
+    "type": "skel",
+    "named": false
+  },
+  {
+    "type": "suffix",
+    "named": false
+  },
+  {
+    "type": "sum",
+    "named": false
+  },
+  {
+    "type": "t",
+    "named": false
+  },
+  {
+    "type": "tags",
+    "named": false
+  },
+  {
+    "type": "timeline",
+    "named": false
+  },
+  {
+    "type": "timestamp",
+    "named": false
+  },
+  {
+    "type": "trace",
+    "named": false
+  },
+  {
+    "type": "true",
+    "named": false
+  },
+  {
+    "type": "turbo_macro",
+    "named": true
+  },
+  {
+    "type": "type",
+    "named": false
+  },
+  {
+    "type": "u",
+    "named": false
+  },
+  {
+    "type": "uid",
+    "named": false
+  },
+  {
+    "type": "uid_touched",
+    "named": false
+  },
+  {
+    "type": "user",
+    "named": false
+  },
+  {
+    "type": "user_touched",
+    "named": false
+  },
+  {
+    "type": "version",
+    "named": false
+  },
+  {
+    "type": "w",
+    "named": false
+  },
+  {
+    "type": "way",
+    "named": false
+  },
+  {
+    "type": "way_cnt",
+    "named": false
+  },
+  {
+    "type": "way_link",
+    "named": false
+  },
+  {
+    "type": "ways",
+    "named": false
+  },
+  {
+    "type": "wr",
+    "named": false
+  },
+  {
+    "type": "{",
+    "named": false
+  },
+  {
+    "type": "||",
+    "named": false
+  },
+  {
+    "type": "}",
+    "named": false
+  },
+  {
+    "type": "~",
+    "named": false
+  }
+]
